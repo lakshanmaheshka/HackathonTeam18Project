@@ -1,0 +1,259 @@
+{
+  "None_Data Engineer": {
+    "name": "None",
+    "job_title": "Data Engineer",
+    "features": {
+      "full_name": "None",
+      "email": "None",
+      "phone": "None",
+      "education": {
+        "degree": "None",
+        "major": "None",
+        "university": "None",
+        "start_date": "None",
+        "end_date": "None",
+        "grade": "None"
+      },
+      "total_experience_years": 0.0,
+      "education_level": "None",
+      "leadership_experience": 0,
+      "has_research_work": 0,
+      "skills": [],
+      "projects": [],
+      "certifications": []
+    },
+    "experience_level": "Junior",
+    "resume_score": 16.297997482937962,
+    "job_fit": "Not Fit",
+    "job_fit_reason": "Unable to analyze candidate fit due to technical error",
+    "timestamp": "2025-10-24T14:33:55.198131"
+  },
+  "Abhishek Maurya_Data Engineer": {
+    "name": "Abhishek Maurya",
+    "job_title": "Data Engineer",
+    "features": {
+      "full_name": "Abhishek Maurya",
+      "email": "mabhishekc7@gmail.com",
+      "phone": "7007466606",
+      "education": {
+        "degree": "Bachelor's",
+        "major": "Computer Science",
+        "university": "Acharya Institute of Technology",
+        "start_date": "None",
+        "end_date": "2021",
+        "grade": "None"
+      },
+      "total_experience_years": 3.17,
+      "education_level": "Bachelor's",
+      "leadership_experience": 0,
+      "has_research_work": 0,
+      "skills": [
+        "Python",
+        "PySpark",
+        "SQL",
+        "AWS (S3, Lakehouse)",
+        "Jira",
+        "Databricks",
+        "SAP Business Warehouse (BW)",
+        "Jenkins",
+        "Bitbucket"
+      ],
+      "projects": [],
+      "certifications": [
+        "Databricks Lakehouse Fundamentals Accreditation",
+        "Infosys Lex: AWS Cloud Fundamentals"
+      ]
+    },
+    "experience_level": "Mid",
+    "resume_score": 29.926953306810105,
+    "job_fit": "Fit",
+    "job_fit_reason": "The candidate's skills (Python, PySpark, SQL, AWS, Databricks Lakehouse) align exceptionally well with designing/managing data pipelines and supporting data architecture. Their 3.17 years of experience and Bachelor's in Computer Science are appropriate for this Data Engineer role, and certifications further strengthen their relevant expertise.",
+    "timestamp": "2025-10-24T14:50:36.238412",
+    "interview_score": 4.948418998718262,
+    "interview_results": {
+      "Q1": {
+        "question_id": "Q1",
+        "score": 8.102001190185547,
+        "feedback": "You've correctly identified modern, scalable tools like AWS Glue and Databricks Auto Loader for ingestion into Delta Lake, and it's excellent that you emphasize crucial aspects like schema evolution and validations. To make your answer more comprehensive, consider detailing the typical data layering strategy (e.g., bronze, silver, gold) and specific types of data quality checks you would implement. Additionally, mentioning the orchestration mechanism for these data pipelines would provide a more complete picture of a robust design."
+      },
+      "Q2": {
+        "question_id": "Q2",
+        "score": 6.866097450256348,
+        "feedback": "You've correctly highlighted several essential components, such as tracking key metrics (completeness, accuracy), implementing validation rules, and leveraging alerts and quarantine zones for early issue detection.\n\nTo make your answer more comprehensive, consider detailing the *stages* at which validation occurs (e.g., ingestion, transformation, loading) and expanding on other crucial quality dimensions. Additionally, including proactive measures like data lineage or contracts, and discussing specific tools or incident response plans, would demonstrate a more robust and structured approach."
+      },
+      "Q3": {
+        "question_id": "Q3",
+        "score": 8.773996353149414,
+        "feedback": "You've accurately highlighted data skew and shuffles as key performance issues and correctly identified the Spark UI, repartitioning, caching, and built-in functions as relevant solutions. To significantly strengthen your answer, elaborate on *how* the Spark UI helps diagnose these problems and expand on the specific optimization techniques beyond just mentioning them. Incorporating crucial strategies like broadcast joins, filtering early, memory tuning, and using efficient file formats (e.g., Parquet) would provide a much more comprehensive and actionable response."
+      },
+      "Q4": {
+        "question_id": "Q4",
+        "score": 1.0,
+        "feedback": "Your solution is incomplete and does not address the core requirements of the question. You need to first filter transactions within the last 30 days and then implement logic to find the most frequent product category, potentially using window functions or multiple aggregations. Additionally, consider aliasing your aggregated columns for better readability."
+      },
+      "Q5": {
+        "question_id": "Q5",
+        "score": 0.0,
+        "feedback": "Your solution is written in PySpark DataFrame syntax, not SQL, which was explicitly requested. Additionally, the logic attempts to solve a completely different problem using `transactions_df` and `customer_id` instead of the specified `employee_salaries` table and its columns. Please provide an SQL query that directly addresses the problem's requirements."
+      }
+    }
+  },
+  "GOKUL CHAKKARVARTHI S_Software Engineer": {
+    "name": "GOKUL CHAKKARVARTHI S",
+    "job_title": "Software Engineer",
+    "features": {
+      "full_name": "GOKUL CHAKKARVARTHI S",
+      "email": "gokulchakkarvarthi@gmail.com",
+      "phone": "+91-9842862783",
+      "education": {
+        "degree": "Bachelor of Engineering",
+        "major": "Computer Science and Engineering",
+        "university": "Sri Krishna College of Engineering and Technology",
+        "start_date": "None",
+        "end_date": "2020",
+        "grade": "None"
+      },
+      "total_experience_years": 3.67,
+      "education_level": "Bachelor's",
+      "leadership_experience": 1,
+      "has_research_work": 0,
+      "skills": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "Microservices Architecture",
+        "React.js",
+        "jQuery",
+        "MongoDB",
+        "MySQL",
+        "Git",
+        "Postman",
+        "Freshdesk",
+        "Freshsales",
+        "Salesforce",
+        "Asana",
+        "Third-party API integrations",
+        "Middleware Development",
+        "Regex Patterns",
+        "Agile Methodologies",
+        "Debugging",
+        "Performance Optimization"
+      ],
+      "projects": [],
+      "certifications": [
+        "Certified completion of the MERN stack course",
+        "Freshdesk Product Expert Test for Admins",
+        "Google Certification For Web Development",
+        "Cloud Bull Certification",
+        "NPTEL certified in Introduction to Modern Applications",
+        "NPTEL certified in Joy Of Computing Using Python",
+        "Cambridge BEC Certification"
+      ]
+    },
+    "experience_level": "Mid",
+    "resume_score": 33.36315188233931,
+    "job_fit": "Fit",
+    "job_fit_reason": "The candidate possesses a strong foundation in programming (JavaScript, Node.js, Python), extensive backend skills (Node.js, Express.js, Microservices, RESTful APIs, MongoDB, MySQL), and relevant certifications, aligning well with the job's focus on backend services. Their Bachelor's in Computer Science and Engineering provides a solid theoretical background in data structures and algorithms, complemented by 3.67 years of experience which is appropriate for a Software Engineer role.",
+    "timestamp": "2025-10-24T14:59:19.444125",
+    "interview_score": 7.220357513427734,
+    "interview_results": {
+      "Q1": {
+        "question_id": "Q1",
+        "score": 8.507684707641602,
+        "feedback": "You've successfully identified the core benefits (scalability, independent deployments, technology flexibility), major challenges (complexity, inter-service communication, data consistency), and crucial migration factors (team structure, deployment needs). To enhance your answer, consider adding more specific details or examples for each point, such as better fault isolation as a benefit or the complexities of distributed transactions and service discovery as challenges. Expanding on factors like existing technical debt and business domain complexity would also make your response more comprehensive."
+      },
+      "Q2": {
+        "question_id": "Q2",
+        "score": 7.580458641052246,
+        "feedback": "Your answer correctly identifies key elements like using plural nouns for resources, standard HTTP methods, common status codes, and provides an accurate definition of idempotency, correctly classifying methods. To significantly improve, elaborate on the *purpose* of each HTTP method (e.g., GET for retrieval, POST for creation, PATCH for partial updates) and explain what each status code *signifies* for clearer guidance. Additionally, consider mentioning best practices like resource nesting and why POST isn't idempotent to demonstrate a deeper understanding."
+      },
+      "Q3": {
+        "question_id": "Q3",
+        "score": 8.013644218444824,
+        "feedback": "Your answer is a great, concise summary that accurately captures the core benefits (faster lookups) and key drawbacks (slower writes, increased storage), along with good advice on column selection. To provide a more complete conceptual answer, you could briefly explain *how* indexes achieve this speedup (e.g., as a sorted data structure like a B-tree that stores pointers to data). Additionally, consider mentioning that too many indexes can degrade overall performance due to maintenance overhead, or that query optimizers don't always use them."
+      },
+      "Q4": {
+        "question_id": "Q4",
+        "score": 4.0,
+        "feedback": "The solution correctly sets up Express and implements the GET endpoint. However, the POST endpoint is critically incomplete, lacking the logic to actually create and store the product, generate an ID, and send a success response. Additionally, the server startup (`app.listen`) is missing, making the code non-executable. For a new product, the server should typically generate the `id`, not expect it from the client."
+      },
+      "Q5": {
+        "question_id": "Q5",
+        "score": 8.0,
+        "feedback": "The solution correctly implements the core logic for finding the most frequent word, including case-insensitivity, using an efficient single-pass approach. However, it does not explicitly handle empty or null input arrays, returning an empty string `''` instead of `null` as demonstrated in the reference solution for this edge case. Adding a check for `!words || words.length === 0` at the beginning would make it more robust."
+      }
+    }
+  },
+  "DIVYA M_Test Engineer": {
+    "name": "DIVYA M",
+    "job_title": "Test Engineer",
+    "features": {
+      "full_name": "DIVYA M",
+      "email": "divyaswasthikguru@gmail.com",
+      "phone": "+91 6379801918",
+      "education": {
+        "degree": "Master of Computer Application",
+        "major": "Computer Application",
+        "university": "Hindustan Institute of Technology",
+        "start_date": "None",
+        "end_date": "2015",
+        "grade": "None"
+      },
+      "total_experience_years": 2.92,
+      "education_level": "Master's",
+      "leadership_experience": 0,
+      "has_research_work": 0,
+      "skills": [
+        "Core Java",
+        "Selenium WebDriver",
+        "Playwright",
+        "Cucumber",
+        "Page Object Model (POM)",
+        "TestNG",
+        "JUnit",
+        "Git",
+        "JIRA",
+        "Maven",
+        "Jenkins",
+        "Postman",
+        "RestAssured",
+        "SQL",
+        "Agile Scrum Methodology",
+        "SDLC",
+        "STLC",
+        "Functional Testing",
+        "Regression Testing",
+        "Smoke Testing",
+        "Sanity Testing",
+        "API Testing",
+        "Web Application Testing",
+        "Test Case Design",
+        "Test Execution",
+        "Defect Tracking",
+        "Test Planning",
+        "Test Data Management",
+        "Test Environment Setup",
+        "Test Metrics",
+        "Test Process Improvement",
+        "Test Automation",
+        "Behavior-Driven Development (BDD)",
+        "Cross-Browser Automation",
+        "CI/CD pipelines",
+        "Continuous Testing"
+      ],
+      "projects": [
+        "CATCH (Ecommerce)",
+        "BrooklineBank(Insurance)"
+      ],
+      "certifications": []
+    },
+    "experience_level": "Mid",
+    "resume_score": 29.57857348123243,
+    "job_fit": "Fit",
+    "job_fit_reason": "The candidate is an excellent fit, possessing a strong and diverse skill set in both manual and automated testing, including modern tools like Selenium, Playwright, Cucumber, and CI/CD pipelines. With nearly 3 years of relevant experience and a Master's degree, they exceed the basic requirements for a role that also encourages freshers, making them a highly capable candidate.",
+    "timestamp": "2025-10-24T15:39:50.382479"
+  }
+}

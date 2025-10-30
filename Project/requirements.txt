@@ -1,0 +1,16 @@
+streamlit
+google-generativeai
+sentence-transformers
+huggingface-hub
+faiss-cpu
+numpy
+scikit-learn
+pandas
+python-dotenv
+pymupdf
+transformers
+sentencepiece
+PyPDF2
+pytest
+joblib
+plotly
